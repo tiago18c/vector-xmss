@@ -13,9 +13,9 @@ pinocchio = { version = "0.11.0", default-features = false }
 solana-address = "2.6.0"
 vector-xmss = { path = "sdk", default-features = false }
 # Until Vector's crates are on crates.io.
-vector-signer = { git = "https://github.com/blueshift-gg/vector", rev = "8502d2fda0e2c7cd68dac7ab8b73340265418bb8" }
-vector-testing = { git = "https://github.com/blueshift-gg/vector", rev = "8502d2fda0e2c7cd68dac7ab8b73340265418bb8" }
-vector-interface = { git = "https://github.com/blueshift-gg/vector", rev = "8502d2fda0e2c7cd68dac7ab8b73340265418bb8" }
+vector-signer = { git = "https://github.com/tiago18c/vector", rev = "01b3bc812a6c7eb6981893fdf170a048140949e3" }
+vector-testing = { git = "https://github.com/tiago18c/vector", rev = "01b3bc812a6c7eb6981893fdf170a048140949e3" }
+vector-interface = { git = "https://github.com/tiago18c/vector", rev = "01b3bc812a6c7eb6981893fdf170a048140949e3" }
 
 # What `solana-verify` builds with.
 [workspace.metadata.cli]

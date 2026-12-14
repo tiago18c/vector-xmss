@@ -108,17 +108,17 @@ fn initialize_checks_pda() {
     // Shared with sdk/ts/test/xmss.test.ts.
     assert_eq!(
         vector.to_string(),
-        "wNwx7zjap1pSsTDpNBXpv1C5zbBm8nmCnfsw5gT3Gvq"
+        "883jMS5sKNgL3VLLYUuDPAPph8WJ9KJiJdjzHM3eSyUw"
     );
-    assert_eq!(bump, 253);
+    assert_eq!(bump, 255);
     let receiver = Address::new_from_array([9; 32]);
     let withdraw = create_withdraw_instruction(&vector, &receiver, 1234);
     let next = xmss_identity(&[7; 41], 0);
     assert_eq!(
         unsigned(&XMSS, &identity, &next, NONCE, &[withdraw]).message,
         [
-            126, 140, 10, 95, 154, 226, 118, 190, 227, 240, 68, 116, 90, 82, 36, 4, 82, 168, 244,
-            174, 236, 162, 253, 248, 89, 135, 128, 227, 216, 78, 228, 244
+            133, 165, 152, 227, 12, 49, 164, 159, 73, 125, 176, 36, 219, 150, 38, 150, 16, 208,
+            111, 92, 173, 37, 28, 236, 59, 83, 78, 104, 41, 37, 237, 80
         ],
     );
     let accounts = [

@@ -13,7 +13,7 @@ use vector_signer::{signed_hash, SignError, VectorSigner};
 
 #[cfg(feature = "idl")]
 codama::codama_program!(name = "vector-xmss");
-declare_id!("xmssJw63Hfa9EfEjaWf4ukGsBp2XNRYoMeyxQb1HmFt");
+declare_id!("8g1iFffdk1rijdWT6dCTbnAdzB3FSc3bzeLAiUKcTrEp");
 
 /// Length of a public key.
 pub const PUBLIC_KEY_LEN: usize = 41;

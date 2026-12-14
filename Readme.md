@@ -7,7 +7,7 @@ A [Vector](https://github.com/blueshift-gg/vector) account controlled by a hash-
 
 | | |
 |---|---|
-| Program ID | `xmssJw63Hfa9EfEjaWf4ukGsBp2XNRYoMeyxQb1HmFt` |
+| Program ID | `8g1iFffdk1rijdWT6dCTbnAdzB3FSc3bzeLAiUKcTrEp` |
 | Identity | 45 bytes: the 41-byte public key, then the lowest leaf that may sign next |
 | Signature | 1,037 bytes |
 | Next key | 45 bytes, in every `Verify` |
