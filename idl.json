@@ -68,10 +68,6 @@
                 "kind": "fixedCountNode",
                 "value": 45
               }
-            },
-            "display": {
-              "kind": "structFieldDisplayNode",
-              "skip": "always"
             }
           },
           {
@@ -88,10 +84,6 @@
                 "kind": "fixedCountNode",
                 "value": 1037
               }
-            },
-            "display": {
-              "kind": "structFieldDisplayNode",
-              "skip": "always"
             }
           }
         ],

@@ -104,9 +104,7 @@ enum Instruction {
     )]
     Verify {
         /// What signs after this, which the account stores.
-        #[cfg_attr(feature = "idl", codama(display(skip = always)))]
         next_key: [u8; 45],
-        #[cfg_attr(feature = "idl", codama(display(skip = always)))]
         signature: [u8; 1037],
     } = 1,
 }
