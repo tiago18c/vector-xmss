@@ -94,12 +94,19 @@ enum Instruction {
         codama(account(name = "vector", docs = "The vector account, which stores the key")),
         codama(account(
             name = "message",
-            docs = "The message, as an address: no account is there"
+            docs = "The message, as an address: no account is there",
+            display(skip = always)
+        )),
+        codama(display(
+            intent = "Verify XMSS signature",
+            interpolated_intent = "Verify XMSS signature by vector ${accounts.vector}"
         ))
     )]
     Verify {
         /// What signs after this, which the account stores.
+        #[cfg_attr(feature = "idl", codama(display(skip = always)))]
         next_key: [u8; 45],
+        #[cfg_attr(feature = "idl", codama(display(skip = always)))]
         signature: [u8; 1037],
     } = 1,
 }
