@@ -28,7 +28,11 @@
             "isSigner": false,
             "docs": [
               "The digest, as an address: no account is there"
-            ]
+            ],
+            "display": {
+              "kind": "instructionAccountDisplayNode",
+              "skip": "always"
+            }
           }
         ],
         "arguments": [
@@ -80,7 +84,12 @@
               }
             }
           }
-        ]
+        ],
+        "display": {
+          "kind": "instructionDisplayNode",
+          "intent": "Verify XMSS signature",
+          "interpolatedIntent": "Verify XMSS signature by vector ${accounts.vector}"
+        }
       }
     ],
     "errors": [

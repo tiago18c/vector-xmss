@@ -93,7 +93,12 @@ pub fn signer<'a>(
     )),
     codama(account(
         name = "digest",
-        docs = "The digest, as an address: no account is there"
+        docs = "The digest, as an address: no account is there",
+        display(skip = always)
+    )),
+    codama(display(
+        intent = "Verify XMSS signature",
+        interpolated_intent = "Verify XMSS signature by vector ${accounts.vector}"
     ))
 )]
 struct Verify {
