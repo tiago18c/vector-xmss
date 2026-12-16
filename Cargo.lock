@@ -3320,7 +3320,7 @@ checksum = "06abde3611657adf66d383f00b093d7faecc7fa57071cce2578660c9f1010821"
 [[package]]
 name = "vector-interface"
 version = "0.2.0-rc.1"
-source = "git+https://github.com/blueshift-gg/vector?rev=6c954870d36f78d6b4884206bc4683bc39f1ad53#6c954870d36f78d6b4884206bc4683bc39f1ad53"
+source = "git+https://github.com/tiago18c/vector?rev=e264285f912885a6de8499a209142b5bcc4050f5#e264285f912885a6de8499a209142b5bcc4050f5"
 dependencies = [
  "pinocchio",
  "solana-address 2.9.1",
@@ -3329,7 +3329,7 @@ dependencies = [
 [[package]]
 name = "vector-signer"
 version = "0.2.0-rc.1"
-source = "git+https://github.com/blueshift-gg/vector?rev=6c954870d36f78d6b4884206bc4683bc39f1ad53#6c954870d36f78d6b4884206bc4683bc39f1ad53"
+source = "git+https://github.com/tiago18c/vector?rev=e264285f912885a6de8499a209142b5bcc4050f5#e264285f912885a6de8499a209142b5bcc4050f5"
 dependencies = [
  "pinocchio",
  "sha2 0.10.9",
@@ -3342,7 +3342,7 @@ dependencies = [
 [[package]]
 name = "vector-testing"
 version = "0.2.0-rc.1"
-source = "git+https://github.com/blueshift-gg/vector?rev=6c954870d36f78d6b4884206bc4683bc39f1ad53#6c954870d36f78d6b4884206bc4683bc39f1ad53"
+source = "git+https://github.com/tiago18c/vector?rev=e264285f912885a6de8499a209142b5bcc4050f5#e264285f912885a6de8499a209142b5bcc4050f5"
 dependencies = [
  "mollusk-svm",
  "mollusk-svm-programs-token",

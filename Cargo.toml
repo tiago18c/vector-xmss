@@ -15,9 +15,9 @@ solana-instruction = "3.4.0"
 solana-nostd-sha256 = { version = "0.2.0", features = ["static-syscalls"] }
 vector-xmss = { path = "sdk", default-features = false }
 # Until Vector's crates are on crates.io.
-vector-signer = { git = "https://github.com/blueshift-gg/vector", rev = "6c954870d36f78d6b4884206bc4683bc39f1ad53" }
-vector-testing = { git = "https://github.com/blueshift-gg/vector", rev = "6c954870d36f78d6b4884206bc4683bc39f1ad53" }
-vector-interface = { git = "https://github.com/blueshift-gg/vector", rev = "6c954870d36f78d6b4884206bc4683bc39f1ad53" }
+vector-signer = { git = "https://github.com/tiago18c/vector", rev = "e264285f912885a6de8499a209142b5bcc4050f5" }
+vector-testing = { git = "https://github.com/tiago18c/vector", rev = "e264285f912885a6de8499a209142b5bcc4050f5" }
+vector-interface = { git = "https://github.com/tiago18c/vector", rev = "e264285f912885a6de8499a209142b5bcc4050f5" }
 
 # What `solana-verify` builds with.
 [workspace.metadata.cli]
