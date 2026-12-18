@@ -16,7 +16,7 @@ use {
 
 #[cfg(feature = "idl")]
 codama::codama_program!(name = "vector-xmss");
-declare_id!("xmssJw63Hfa9EfEjaWf4ukGsBp2XNRYoMeyxQb1HmFt");
+declare_id!("GhbFsGz7iUPY6zNfYFsJbhvwF2gNns5Un8PNv2KRGwav");
 
 /// Length of a public key.
 pub const PUBLIC_KEY_LEN: usize = 41;
