@@ -5,7 +5,7 @@
   "program": {
     "kind": "programNode",
     "name": "vectorXmss",
-    "publicKey": "xmssJw63Hfa9EfEjaWf4ukGsBp2XNRYoMeyxQb1HmFt",
+    "publicKey": "GhbFsGz7iUPY6zNfYFsJbhvwF2gNns5Un8PNv2KRGwav",
     "version": "0.1.0-rc.2",
     "instructions": [
       {
