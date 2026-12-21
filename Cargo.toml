@@ -3,7 +3,7 @@ resolver = "2"
 members = ["program", "sdk"]
 
 [workspace.package]
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 edition = "2021"
 license = "MIT"
 repository = "https://github.com/blueshift-gg/vector-xmss"
@@ -14,9 +14,9 @@ solana-address = "2.9.1"
 solana-instruction = "3.4.0"
 solana-nostd-sha256 = { version = "0.2.0", features = ["static-syscalls"] }
 vector-xmss = { path = "sdk", default-features = false }
-vector-signer = "0.2.0-rc.1"
-vector-testing = "0.2.0-rc.1"
-vector-interface = "0.2.0-rc.1"
+vector-signer = "0.2.0-rc.2"
+vector-testing = "0.2.0-rc.2"
+vector-interface = "0.2.0-rc.2"
 
 # What `solana-verify` builds with.
 [workspace.metadata.cli]

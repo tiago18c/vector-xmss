@@ -8,20 +8,20 @@
         "@noble/hashes": "^1.7.0",
       },
       "devDependencies": {
-        "@blueshift-gg/vector": "^0.2.0-rc.1",
+        "@blueshift-gg/vector": "^0.2.0-rc.2",
         "@solana/web3.js": "^3.2.1",
         "@types/node": "^22.0.0",
         "typescript": "^5.4.0",
         "vitest": "^4.1.11",
       },
       "peerDependencies": {
-        "@blueshift-gg/vector": "^0.2.0-rc.1",
+        "@blueshift-gg/vector": "^0.2.0-rc.2",
         "@solana/web3.js": "^3.2.1",
       },
     },
   },
   "packages": {
-    "@blueshift-gg/vector": ["@blueshift-gg/vector@0.2.0-rc.1", "", { "dependencies": { "@noble/hashes": "^1.7.0" }, "peerDependencies": { "@solana/web3.js": "^3.2.1" } }, "sha512-AIWnd/MYnE4Pu+ah1cdhodk1Jd09M/HX5amEQckcYyMsBLm1UaJZfh5krMk9X4SWqKCXNtiu3Xjt79mQBmz/gg=="],
+    "@blueshift-gg/vector": ["@blueshift-gg/vector@0.2.0-rc.2", "", { "dependencies": { "@noble/hashes": "^1.7.0" }, "peerDependencies": { "@solana/web3.js": "^3.2.1" } }, "sha512-gGfWBDvCuGftipBJ/gDFBgyqLyAP2IgwComWH+FgUBTl90+d98YA1817NFPSkw8d5TnCe2xU7TBHnRMAbNIqdA=="],
 
     "@jridgewell/sourcemap-codec": ["@jridgewell/sourcemap-codec@1.6.0", "", {}, "sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw=="],
 

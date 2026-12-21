@@ -11,12 +11,12 @@ use solana_instruction::Instruction;
 use solana_program_error::ProgramError;
 use solana_xmss::{self as xmss, hazmat};
 use vector_signer::{
-    create_withdraw_instruction, execute, find_vector_pda, signed_hash, Account as Vector, Options,
+    create_withdraw_instruction, execute, find_vector_pda, signed_hash, Account as Vector,
     SignError, VectorAccount,
 };
 use vector_testing::{
-    account_len, build_vector_account, load_vector, process_transaction, unsigned,
-    unsigned_updates, with_state_len, Scheme, NONCE,
+    account_len, build_vector_account, load_vector, outer_signer, process_transaction, unsigned,
+    unsigned_updates, with_state_len, Scheme, NEVER_EXPIRES, NONCE,
 };
 use vector_xmss::{
     identity, parse_identity, Leaf, Xmss, XmssError, ID as XMSS, PUBLIC_KEY_LEN, SIGNATURE_LEN,
@@ -243,12 +243,7 @@ fn after_the_last_leaf_nothing_signs() {
     let approval = Vector::new(Xmss::new(public))
         .at(nonce, Leaf(xmss::LEAVES))
         .sign_with(|_| unreachable!());
-    let Err(refused) = execute(
-        &mut [approval],
-        &Address::new_unique(),
-        &[],
-        &Options::default(),
-    ) else {
+    let Err(refused) = execute(&mut [approval], &outer_signer(), &[], &NEVER_EXPIRES) else {
         panic!("a leaf past the tree's signs");
     };
     assert!(
@@ -399,7 +394,7 @@ fn the_sdk_signers_spend_one_after_the_other() {
         })
     });
     let vector = account.address();
-    let (receiver, payer) = (Address::new_unique(), Address::new_unique());
+    let (receiver, payer) = (Address::new_unique(), outer_signer());
     let withdraw = [create_withdraw_instruction(&vector, &receiver, 1_000_000)];
     let mut nonce = NONCE;
     let mut runs = vec![];
@@ -408,7 +403,7 @@ fn the_sdk_signers_spend_one_after_the_other() {
             &mut [account.at(nonce, Leaf(*leaf)).sign_with(sign)],
             &payer,
             &withdraw,
-            &Options::default(),
+            &NEVER_EXPIRES,
         )
         .unwrap();
         nonce = run.digest;
@@ -448,12 +443,7 @@ fn a_signature_at_another_leaf_is_refused_as_it_comes() {
         let digest: &[u8; 32] = message.try_into()?;
         Ok(key.sign_at(8, digest, fill(&mut seed))?.as_bytes().to_vec())
     });
-    let Err(refused) = execute(
-        &mut [signing],
-        &Address::new_unique(),
-        &[],
-        &Options::default(),
-    ) else {
+    let Err(refused) = execute(&mut [signing], &outer_signer(), &[], &NEVER_EXPIRES) else {
         panic!("a signature at leaf 8 went in for leaf 7");
     };
     assert!(refused.to_string().contains("another leaf"), "{refused}");

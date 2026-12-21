@@ -1,6 +1,6 @@
 {
   "name": "@blueshift-gg/vector-xmss",
-  "version": "0.1.0-rc.1",
+  "version": "0.1.0-rc.2",
   "description": "XMSS keys for Vector accounts",
   "license": "MIT",
   "repository": {
@@ -27,11 +27,11 @@
     "prepublishOnly": "tsc -p tsconfig.json"
   },
   "peerDependencies": {
-    "@blueshift-gg/vector": "^0.2.0-rc.1",
+    "@blueshift-gg/vector": "^0.2.0-rc.2",
     "@solana/web3.js": "^3.2.1"
   },
   "devDependencies": {
-    "@blueshift-gg/vector": "^0.2.0-rc.1",
+    "@blueshift-gg/vector": "^0.2.0-rc.2",
     "@solana/web3.js": "^3.2.1",
     "@types/node": "^22.0.0",
     "typescript": "^5.4.0",
