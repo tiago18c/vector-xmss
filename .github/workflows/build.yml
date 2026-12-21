@@ -1,0 +1,15 @@
+# The build anyone can reproduce, under its own name in Actions. CI runs the
+# same build before its tests.
+name: Verifiable build
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    uses: blueshift-gg/vector/.github/workflows/build.yml@a4b38f550c9d491dad9927ad96decc146879ed53
