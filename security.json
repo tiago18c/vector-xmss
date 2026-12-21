@@ -1,0 +1,17 @@
+{
+  "name": "Vector XMSS",
+  "logo": "",
+  "description": "XMSS verifier for Vector accounts",
+  "project_url": "https://github.com/blueshift-gg/vector-xmss",
+  "contacts": [],
+  "policy": "",
+  "preferred_languages": [
+    "en"
+  ],
+  "source_code": "https://github.com/blueshift-gg/vector-xmss",
+  "source_release": "v0.1.0-rc.2",
+  "source_revision": "b06383657089dc203c26a0bfcd9bc390137cbb95",
+  "auditors": [],
+  "sdk": "https://github.com/blueshift-gg/vector-xmss/tree/master/sdk",
+  "version": "0.1.0-rc.2"
+}
